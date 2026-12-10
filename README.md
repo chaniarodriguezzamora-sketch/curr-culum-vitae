@@ -1,2 +1,2 @@
 # curr-culum-vitae
-Chania Rodríguez
+Chania Rodríguez Zamora

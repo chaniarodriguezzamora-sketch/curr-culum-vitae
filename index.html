@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chania Rodríguez — CV Editorial</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-primary: #FFFFFF;
+      --bg-secondary: #F6F6F6;
+      --text-main: #000000;
+      --text-muted: #595959;
+      --border-light: #E5E5E5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      border-radius: 0 !important; /* Estética 100% recta tipo Inditex / Stradivarius */
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-main);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Barra superior fija */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-light);
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      gap: 28px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text-main);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    nav a span {
+      color: var(--text-muted);
+      margin-right: 4px;
+      font-weight: 400;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    main {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 40px 40px 80px;
+    }
+
+    /* Hero Editorial */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 56px;
+      align-items: end;
+      margin-bottom: 90px;
+      padding-bottom: 60px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .hero-photo {
+      width: 160px;
+      max-width: 100%;
+      aspect-ratio: 4 / 5;
+      align-self: center;
+      justify-self: center;
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-light);
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      outline: 6px solid var(--bg-secondary);
+      outline-offset: 6px;
+    }
+
+    .hero-info {
+      padding-bottom: 10px;
+    }
+
+    .tag-new {
+      display: inline-block;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      background: var(--text-main);
+      color: var(--bg-primary);
+      padding: 5px 12px;
+      margin-bottom: 22px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 3.8vw, 3.3rem);
+      font-weight: 300;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 500px;
+      margin-bottom: 28px;
+      font-weight: 300;
+    }
+
+    .contact-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .cta-group {
+      display: flex;
+      gap: 12px;
+    }
+
+    .btn-primary {
+      background: var(--text-main);
+      color: var(--bg-primary);
+      border: 1px solid var(--text-main);
+      padding: 14px 28px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--text-main);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text-main);
+      border: 1px solid var(--text-main);
+      padding: 14px 28px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--text-main);
+      color: var(--bg-primary);
+    }
+
+    /* Secciones numeradas */
+    .section-block {
+      margin-bottom: 85px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--text-main);
+      padding-bottom: 12px;
+      margin-bottom: 36px;
+    }
+
+    .section-header h2 {
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .section-header .index-num {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    /* Catálogo de Experiencia */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .catalog-card {
+      background: var(--bg-secondary);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 310px;
+      border: 1px solid transparent;
+      transition: border-color 0.2s ease;
+    }
+
+    .catalog-card:hover {
+      border-color: var(--text-main);
+    }
+
+    .card-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.66rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .card-role {
+      font-size: 1.02rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+
+    .card-company {
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .card-desc {
+      font-size: 0.84rem;
+      color: var(--text-main);
+      font-weight: 300;
+    }
+
+    .card-desc ul {
+      padding-left: 16px;
+    }
+
+    .card-desc li {
+      margin-bottom: 6px;
+    }
+
+    /* Ficha técnica para Formación, Herramientas e Idiomas */
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .spec-table tr {
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .spec-table td {
+      padding: 20px 0;
+      font-size: 0.85rem;
+      vertical-align: top;
+    }
+
+    .spec-label {
+      width: 28%;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .spec-value {
+      font-weight: 400;
+      line-height: 1.7;
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill-item {
+      border: 1px solid var(--border-light);
+      padding: 5px 12px;
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* Marquee inferior */
+    .marquee-bar {
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      padding: 12px 0;
+      overflow: hidden;
+      white-space: nowrap;
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .marquee-content {
+      display: inline-block;
+      animation: scrollText 26s linear infinite;
+    }
+
+    @keyframes scrollText {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    footer {
+      padding: 40px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* Impresión en PDF A4 horizontal */
+    @page {
+      size: A4 landscape;
+      margin: 12mm;
+    }
+
+    @media print {
+      header, .marquee-bar, .cta-group { display: none; }
+      main { padding: 0; }
+      .hero-grid { margin-bottom: 30px; padding-bottom: 20px; grid-template-columns: 0.6fr 1.4fr; gap: 30px; }
+      .section-block { margin-bottom: 30px; }
+      .catalog-card { min-height: auto; padding: 18px; }
+      .catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .catalog-grid { grid-template-columns: 1fr; }
+      header { padding: 16px 20px; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand-name">CHANIA RODRÍGUEZ</div>
+    <nav>
+      <a href="#experiencia"><span>01</span> EXPERIENCIA</a>
+      <a href="#formacion"><span>02</span> FORMACIÓN</a>
+      <a href="#herramientas"><span>03</span> COMPOSICIÓN</a>
+      <a href="#contacto"><span>04</span> CONTACTO</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO EDITORIAL -->
+    <section class="hero-grid">
+      <!-- Guarda tu foto de perfil en la misma carpeta como "foto.jpg" -->
+      <img class="hero-photo" src="foto.jpg" alt="Chania Rodríguez">
+      <div class="hero-info">
+        <span class="tag-new">GRADUADA EN TURISMO · 2026</span>
+        <h1 class="hero-title">RECEPCIÓN HOTELERA &amp; GESTIÓN DE CLIENTES</h1>
+        <p class="hero-subtitle">
+          Graduada en Turismo por la Universidad de Cádiz con experiencia práctica en recepción de hoteles de hasta 5 estrellas y gestión integral de huéspedes durante temporada alta.
+        </p>
+        <div class="contact-strip">
+          <span>Jerez de la Frontera, Cádiz</span>
+          <span>·</span>
+          <span>625 93 67 44</span>
+          <span>·</span>
+          <span>chanialezam@gmail.com</span>
+        </div>
+        <div class="cta-group">
+          <a href="mailto:chanialezam@gmail.com" class="btn-primary">CONTACTAR</a>
+          <button onclick="window.print()" class="btn-secondary">DESCARGAR PDF</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 EXPERIENCIA LABORAL -->
+    <section id="experiencia" class="section-block">
+      <div class="section-header">
+        <h2>01 · EXPERIENCIA LABORAL</h2>
+        <span class="index-num">HOSPITALITY EDIT</span>
+      </div>
+      <div class="catalog-grid">
+        <article class="catalog-card">
+          <div>
+            <div class="card-meta">
+              <span>22-25 JUL. / 15 OCT. 2026</span>
+              <span>EL PUERTO DE SANTA MARÍA</span>
+            </div>
+            <h3 class="card-role">Recepcionista de Hotel (Refuerzo)</h3>
+            <div class="card-company">Hotel Soho Boutique Duques de Medinaceli</div>
+            <div class="card-desc">
+              <p>Cubrición puntual de plantilla por sustitución temporal en establecimiento hotelero de categoría 5 estrellas.</p>
+            </div>
+          </div>
+          <div class="card-meta" style="margin-bottom:0; margin-top:20px;">
+            <span>5 ESTRELLAS</span>
+            <span>REF. 01/26</span>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div>
+            <div class="card-meta">
+              <span>02 MAR. 2026 — 30 JUN. 2026</span>
+              <span>JEREZ DE LA FRONTERA</span>
+            </div>
+            <h3 class="card-role">Recepcionista en Prácticas</h3>
+            <div class="card-company">Hotel ITC Jerez</div>
+            <div class="card-desc">
+              <ul>
+                <li>Apoyo diario en recepción: check-in y check-out de huéspedes.</li>
+                <li>Atención telefónica y presencial con información turística personalizada.</li>
+                <li>Gestión de reservas y asignación de habitaciones mediante PMS.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-meta" style="margin-bottom:0; margin-top:20px;">
+            <span>FRONT DESK &amp; PMS</span>
+            <span>REF. 02/26</span>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <div>
+            <div class="card-meta">
+              <span>01 ABR. 2025 — 28 SEPT. 2025</span>
+              <span>CÁDIZ</span>
+            </div>
+            <h3 class="card-role">Recepcionista &amp; Prácticas</h3>
+            <div class="card-company">Hotel Senator Cádiz</div>
+            <div class="card-desc">
+              <ul>
+                <li>Gestión autónoma del mostrador en temporada alta (jul. — sept. 2025).</li>
+                <li>Facturación, cobros y cuadres de caja diarios.</li>
+                <li>Prácticas curriculares (abr. — jun. 2025): estándares de calidad y operativa de cadena.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="card-meta" style="margin-bottom:0; margin-top:20px;">
+            <span>TEMPORADA ALTA</span>
+            <span>REF. 03/25</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02 FORMACIÓN Y CURSOS -->
+    <section id="formacion" class="section-block">
+      <div class="section-header">
+        <h2>02 · FORMACIÓN ACADÉMICA &amp; CURSOS</h2>
+        <span class="index-num">ACADEMIC ARCHIVE</span>
+      </div>
+      <table class="spec-table">
+        <tr>
+          <td class="spec-label">2022 — 2026</td>
+          <td class="spec-value"><strong>Grado en Turismo</strong> — Universidad de Cádiz</td>
+        </tr>
+        <tr>
+          <td class="spec-label">2016 — 2019</td>
+          <td class="spec-value"><strong>Bachillerato</strong> — Saúl Rubén Delgado Duarte</td>
+        </tr>
+        <tr>
+          <td class="spec-label">FORMACIÓN COMPLEMENTARIA</td>
+          <td class="spec-value">
+            Curso Gestión Inteligente de Destinos Turísticos (2026)<br>
+            Curso Influencer Turístico (2026)<br>
+            Curso Ofimática en la Nube: Google Drive (2022)
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- 03 HERRAMIENTAS E IDIOMAS -->
+    <section id="herramientas" class="section-block">
+      <div class="section-header">
+        <h2>03 · COMPOSICIÓN (HERRAMIENTAS E IDIOMAS)</h2>
+        <span class="index-num">FICHA TÉCNICA</span>
+      </div>
+      <table class="spec-table">
+        <tr>
+          <td class="spec-label">SOFTWARE HOTELERO &amp; DATOS</td>
+          <td class="spec-value">
+            <div class="pill-list">
+              <span class="pill-item">Winhotel</span>
+              <span class="pill-item">Sihot</span>
+              <span class="pill-item">Power BI</span>
+              <span class="pill-item">Excel</span>
+              <span class="pill-item">Google Drive</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="spec-label">CONTENIDO &amp; DISEÑO</td>
+          <td class="spec-value">
+            <div class="pill-list">
+              <span class="pill-item">Canva</span>
+              <span class="pill-item">Edición Fotográfica</span>
+              <span class="pill-item">Edición de Video</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td class="spec-label">IDIOMAS</td>
+          <td class="spec-value">
+            <div class="pill-list">
+              <span class="pill-item">Español · Nativo</span>
+              <span class="pill-item">Inglés · B1</span>
+              <span class="pill-item">Alemán · A2</span>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <!-- CINTA EN MOVIMIENTO -->
+  <div id="contacto" class="marquee-bar">
+    <div class="marquee-content">
+      CHANIA RODRÍGUEZ · GRADUADA EN TURISMO · JEREZ DE LA FRONTERA, CÁDIZ · 625 93 67 44 · CHANIALEZAM@GMAIL.COM · RECEPCIÓN HOTELERA · WINHOTEL &amp; SIHOT · CHANIA RODRÍGUEZ · GRADUADA EN TURISMO · JEREZ DE LA FRONTERA, CÁDIZ · 625 93 67 44 · CHANIALEZAM@GMAIL.COM · RECEPCIÓN HOTELERA · WINHOTEL &amp; SIHOT ·
+    </div>
+  </div>
+
+  <footer>
+    <span>© 2026 CHANIA RODRÍGUEZ — CURRICULUM VITAE</span>
+    <span>JEREZ DE LA FRONTERA · ESPAÑA</span>
+  </footer>
+
+</body>
+</html>

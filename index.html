@@ -1,579 +1,1242 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chania Rodríguez — CV Editorial</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101416">
+  <meta name="description" content="Currículum de Chania Rodríguez Zamora, graduada en Turismo y profesional de recepción hotelera.">
+  <title>Chania Rodríguez Zamora — Turismo y recepción hotelera</title>
+  <script>document.documentElement.classList.add("js");</script>
   <style>
     :root {
-      --bg-primary: #FFFFFF;
-      --bg-secondary: #F6F6F6;
-      --text-main: #000000;
-      --text-muted: #595959;
-      --border-light: #E5E5E5;
+      color-scheme: dark;
+      --ink: #f5f6f4;
+      --muted: #bec7c3;
+      --subtle: #929e99;
+      --accent: #c3e6d3;
+      --accent-strong: #91c9ac;
+      --glass: rgb(18 25 25 / 70%);
+      --glass-strong: rgb(14 20 21 / 84%);
+      --line: rgb(226 240 233 / 16%);
+      --page-width: 1120px;
+      --header-height: 76px;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
 
-    * {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      border-radius: 0 !important; /* Estética 100% recta tipo Inditex / Stradivarius */
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-height) + 24px);
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-primary);
-      color: var(--text-main);
-      line-height: 1.5;
+      isolation: isolate;
+      min-width: 320px;
+      margin: 0;
+      background: #101416;
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Barra superior fija */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border-light);
-      padding: 18px 40px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+    body.menu-open {
+      overflow: hidden;
     }
 
-    .brand-name {
-      font-size: 1.25rem;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
+    a {
+      color: inherit;
     }
 
-    nav {
-      display: flex;
-      gap: 28px;
+    button {
+      color: inherit;
+      font: inherit;
     }
 
-    nav a {
-      text-decoration: none;
-      color: var(--text-main);
-      font-size: 0.72rem;
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
+    .background-video,
+    .background-shade {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
     }
 
-    nav a span {
-      color: var(--text-muted);
-      margin-right: 4px;
-      font-weight: 400;
-    }
-
-    nav a:hover {
-      text-decoration: underline;
-      text-underline-offset: 4px;
-    }
-
-    main {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 40px 40px 80px;
-    }
-
-    /* Hero Editorial */
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 0.85fr 1.15fr;
-      gap: 56px;
-      align-items: end;
-      margin-bottom: 90px;
-      padding-bottom: 60px;
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .hero-photo {
-      width: 160px;
-      max-width: 100%;
-      aspect-ratio: 4 / 5;
-      align-self: center;
-      justify-self: center;
-      background-color: var(--bg-secondary);
-      border: 1px solid var(--border-light);
+    .background-video {
+      z-index: -2;
+      background: #101416;
       object-fit: cover;
-      object-position: top center;
-      display: block;
-      outline: 6px solid var(--bg-secondary);
-      outline-offset: 6px;
     }
 
-    .hero-info {
-      padding-bottom: 10px;
+    .background-shade {
+      z-index: -1;
+      background:
+        linear-gradient(180deg, rgb(8 12 13 / 28%) 0%, rgb(8 12 13 / 42%) 52%, rgb(8 12 13 / 58%) 100%),
+        radial-gradient(ellipse at 50% 20%, rgb(27 55 48 / 18%), transparent 68%);
     }
 
-    .tag-new {
-      display: inline-block;
-      font-size: 0.65rem;
+    .skip-link {
+      position: fixed;
+      z-index: 200;
+      top: 12px;
+      left: 12px;
+      padding: 10px 16px;
+      transform: translateY(-160%);
+      border-radius: 6px;
+      background: var(--accent);
+      color: #102019;
       font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      background: var(--text-main);
-      color: var(--bg-primary);
-      padding: 5px 12px;
-      margin-bottom: 22px;
     }
 
-    .hero-title {
-      font-size: clamp(2.1rem, 3.8vw, 3.3rem);
-      font-weight: 300;
-      line-height: 1.08;
-      letter-spacing: -0.02em;
-      text-transform: uppercase;
-      margin-bottom: 20px;
+    .skip-link:focus {
+      transform: translateY(0);
     }
 
-    .hero-subtitle {
-      font-size: 0.95rem;
-      color: var(--text-muted);
-      max-width: 500px;
-      margin-bottom: 28px;
-      font-weight: 300;
+    .site-header {
+      position: fixed;
+      z-index: 100;
+      inset: 0 0 auto;
+      height: var(--header-height);
+      border-bottom: 1px solid var(--line);
+      background: rgb(10 15 16 / 76%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
     }
 
-    .contact-strip {
+    .header-inner,
+    .wrap {
+      width: min(var(--page-width), calc(100% - 48px));
+      margin-inline: auto;
+    }
+
+    .header-inner {
       display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      font-size: 0.72rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      margin-bottom: 32px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border-light);
-    }
-
-    .cta-group {
-      display: flex;
-      gap: 12px;
-    }
-
-    .btn-primary {
-      background: var(--text-main);
-      color: var(--bg-primary);
-      border: 1px solid var(--text-main);
-      padding: 14px 28px;
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      text-decoration: none;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .btn-primary:hover {
-      background: transparent;
-      color: var(--text-main);
-    }
-
-    .btn-secondary {
-      background: transparent;
-      color: var(--text-main);
-      border: 1px solid var(--text-main);
-      padding: 14px 28px;
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .btn-secondary:hover {
-      background: var(--text-main);
-      color: var(--bg-primary);
-    }
-
-    /* Secciones numeradas */
-    .section-block {
-      margin-bottom: 85px;
-    }
-
-    .section-header {
-      display: flex;
+      height: 100%;
+      align-items: center;
       justify-content: space-between;
-      align-items: baseline;
-      border-bottom: 1px solid var(--text-main);
-      padding-bottom: 12px;
-      margin-bottom: 36px;
-    }
-
-    .section-header h2 {
-      font-size: 0.85rem;
-      font-weight: 600;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-    }
-
-    .section-header .index-num {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    /* Catálogo de Experiencia */
-    .catalog-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
       gap: 24px;
     }
 
-    .catalog-card {
-      background: var(--bg-secondary);
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-height: 310px;
-      border: 1px solid transparent;
-      transition: border-color 0.2s ease;
-    }
-
-    .catalog-card:hover {
-      border-color: var(--text-main);
-    }
-
-    .card-meta {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.66rem;
-      letter-spacing: 0.12em;
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      font-size: 0.79rem;
+      font-weight: 750;
+      letter-spacing: 0.1em;
+      text-decoration: none;
       text-transform: uppercase;
-      color: var(--text-muted);
-      margin-bottom: 18px;
-    }
-
-    .card-role {
-      font-size: 1.02rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-bottom: 6px;
-    }
-
-    .card-company {
-      font-size: 0.78rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      margin-bottom: 16px;
-    }
-
-    .card-desc {
-      font-size: 0.84rem;
-      color: var(--text-main);
-      font-weight: 300;
-    }
-
-    .card-desc ul {
-      padding-left: 16px;
-    }
-
-    .card-desc li {
-      margin-bottom: 6px;
-    }
-
-    /* Ficha técnica para Formación, Herramientas e Idiomas */
-    .spec-table {
-      width: 100%;
-      border-collapse: collapse;
-    }
-
-    .spec-table tr {
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .spec-table td {
-      padding: 20px 0;
-      font-size: 0.85rem;
-      vertical-align: top;
-    }
-
-    .spec-label {
-      width: 28%;
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--text-muted);
-    }
-
-    .spec-value {
-      font-weight: 400;
-      line-height: 1.7;
-    }
-
-    .pill-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .pill-item {
-      border: 1px solid var(--border-light);
-      padding: 5px 12px;
-      font-size: 0.74rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-    }
-
-    /* Marquee inferior */
-    .marquee-bar {
-      border-top: 1px solid var(--border-light);
-      border-bottom: 1px solid var(--border-light);
-      padding: 12px 0;
-      overflow: hidden;
       white-space: nowrap;
-      font-size: 0.7rem;
+    }
+
+    .brand-mark {
+      display: grid;
+      width: 34px;
+      aspect-ratio: 1;
+      place-items: center;
+      border: 1px solid rgb(195 230 211 / 54%);
+      border-radius: 50%;
+      color: var(--accent);
+      font-size: 0.9rem;
+    }
+
+    .primary-nav {
+      display: flex;
+      align-items: center;
+      gap: clamp(16px, 3vw, 36px);
+    }
+
+    .primary-nav a {
+      color: var(--muted);
+      font-size: 0.83rem;
+      font-weight: 550;
+      text-decoration: none;
+      transition: color 180ms ease;
+    }
+
+    .primary-nav a:hover,
+    .primary-nav a:focus-visible {
+      color: var(--accent);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      padding: 10px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgb(255 255 255 / 5%);
+      cursor: pointer;
+    }
+
+    .menu-toggle svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-width: 1.8;
+    }
+
+    main {
+      overflow: clip;
+    }
+
+    .hero {
+      display: flex;
+      min-height: min(850px, 100svh);
+      align-items: center;
+      padding: calc(var(--header-height) + 72px) 0 84px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 260px;
+      align-items: center;
+      gap: clamp(44px, 9vw, 120px);
+    }
+
+    .eyebrow,
+    .section-number {
+      margin: 0;
+      color: var(--accent);
+      font-size: 0.74rem;
+      font-weight: 700;
       letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: var(--text-muted);
     }
 
-    .marquee-content {
-      display: inline-block;
-      animation: scrollText 26s linear infinite;
+    .hero h1 {
+      max-width: 780px;
+      margin: 18px 0 16px;
+      font-size: clamp(3.35rem, 8.5vw, 7rem);
+      font-weight: 650;
+      letter-spacing: -0.075em;
+      line-height: 0.99;
     }
 
-    @keyframes scrollText {
-      from { transform: translateX(0); }
-      to { transform: translateX(-50%); }
+    .hero h1 span {
+      color: var(--accent);
     }
 
-    footer {
-      padding: 40px;
+    .hero-role {
+      margin: 0 0 14px;
+      color: #edf2ee;
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      font-weight: 560;
+    }
+
+    .hero-lead {
+      max-width: 690px;
+      margin: 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 1.6vw, 1.15rem);
+    }
+
+    .hero-contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .hero-contact a {
+      text-decoration-color: rgb(195 230 211 / 45%);
+      text-underline-offset: 4px;
+    }
+
+    .hero-contact a:hover {
+      color: var(--accent);
+    }
+
+    .portrait-wrap {
+      position: relative;
+      width: 230px;
+      justify-self: center;
+    }
+
+    .hero-photo {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border: 1px solid rgb(226 240 233 / 25%);
+      border-radius: 120px 120px 18px 18px;
+      background: var(--glass-strong);
+      object-fit: cover;
+      object-position: center top;
+      box-shadow: 0 24px 70px rgb(0 0 0 / 35%);
+    }
+
+    .portrait-label {
+      position: absolute;
+      right: -24px;
+      bottom: 20px;
+      padding: 10px 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--glass-strong);
+      color: var(--accent);
+      font-size: 0.76rem;
+      font-weight: 650;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    .section {
+      padding: 70px 0;
+    }
+
+    .section-heading {
+      display: grid;
+      grid-template-columns: 150px minmax(0, 1fr);
+      align-items: start;
+      gap: 28px;
+      margin-bottom: 30px;
+    }
+
+    .section-number {
+      padding-top: 12px;
+      color: var(--subtle);
+    }
+
+    .section-heading h2 {
+      margin: 0;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 620;
+      letter-spacing: -0.045em;
+      line-height: 1.15;
+    }
+
+    .section-heading > div > p {
+      margin: 8px 0 0;
+      color: var(--muted);
+    }
+
+    .glass-card {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: var(--glass);
+      box-shadow: 0 24px 70px rgb(0 0 0 / 17%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) minmax(240px, 0.8fr);
+      gap: 22px;
+    }
+
+    .about-copy,
+    .about-aside {
+      padding: clamp(22px, 4vw, 36px);
+    }
+
+    .about-copy p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .about-copy p + p {
+      margin-top: 16px;
+    }
+
+    .fact-row {
+      display: grid;
+      gap: 3px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .fact-row:first-child {
+      padding-top: 0;
+    }
+
+    .fact-row:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .fact-row span {
+      color: var(--subtle);
+      font-size: 0.78rem;
+    }
+
+    .fact-row strong {
+      font-size: 0.93rem;
+      font-weight: 620;
+    }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .experience-card {
+      display: flex;
+      min-height: 330px;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 26px;
+      padding: 24px;
+    }
+
+    .card-topline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: var(--accent);
+      font-size: 0.77rem;
+      font-weight: 650;
+    }
+
+    .card-icon {
+      display: grid;
+      width: 38px;
+      height: 38px;
+      flex: 0 0 auto;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      color: var(--accent);
+    }
+
+    .card-icon svg {
+      width: 20px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .experience-card h3,
+    .education-item h3,
+    .course-note h3,
+    .skill-group h3,
+    .languages h3 {
+      margin: 16px 0 4px;
+      font-size: 1.12rem;
+      font-weight: 640;
+      line-height: 1.35;
+    }
+
+    .company {
+      color: var(--accent);
+      font-size: 0.87rem;
+      font-weight: 550;
+    }
+
+    .experience-card p,
+    .experience-card li {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .experience-card p {
+      margin: 16px 0 0;
+    }
+
+    .experience-card ul {
+      display: grid;
+      gap: 8px;
+      margin: 14px 0 0;
+      padding-left: 18px;
+    }
+
+    .experience-card li::marker,
+    .course-list li::marker {
+      color: var(--accent-strong);
+    }
+
+    .card-foot {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      color: var(--subtle);
+      font-size: 0.75rem;
+    }
+
+    .education-list {
+      overflow: hidden;
+      padding: 0 28px;
+    }
+
+    .education-item {
+      display: grid;
+      grid-template-columns: 120px minmax(0, 1fr) minmax(150px, 0.65fr);
+      align-items: center;
+      gap: 20px;
+      padding: 23px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .education-date,
+    .education-place {
+      color: var(--subtle);
+      font-size: 0.83rem;
+    }
+
+    .education-item h3 {
+      margin: 0;
+    }
+
+    .education-item p {
+      margin: 3px 0 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .education-place {
+      text-align: right;
+    }
+
+    .course-note {
+      padding: 22px 0 26px;
+    }
+
+    .course-note h3 {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: 0.95rem;
+    }
+
+    .course-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 28px;
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.87rem;
+    }
+
+    .skills-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(260px, 0.9fr);
+      gap: 20px;
+    }
+
+    .skill-groups,
+    .languages {
+      padding: clamp(22px, 4vw, 32px);
+    }
+
+    .skill-group + .skill-group {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+
+    .skill-group h3,
+    .languages h3 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 16px;
+      font-size: 1rem;
+    }
+
+    .skill-group h3 svg {
+      width: 20px;
+      height: 20px;
+      flex: 0 0 auto;
+      fill: none;
+      stroke: var(--accent);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .skill-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .skill-chip {
+      padding: 7px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgb(255 255 255 / 4%);
+      color: #e0e8e3;
+      font-size: 0.81rem;
+    }
+
+    .language-row + .language-row {
+      margin-top: 21px;
+    }
+
+    .language-label {
       display: flex;
       justify-content: space-between;
-      font-size: 0.72rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--text-muted);
+      gap: 12px;
+      margin-bottom: 8px;
+      font-size: 0.88rem;
     }
 
-    /* Impresión en PDF A4 horizontal */
-    @page {
-      size: A4 landscape;
-      margin: 12mm;
+    .language-label span:last-child {
+      color: var(--accent);
+    }
+
+    .language-meter {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 5px;
+    }
+
+    .language-meter span {
+      height: 5px;
+      border-radius: 99px;
+      background: rgb(255 255 255 / 13%);
+    }
+
+    .language-meter .filled {
+      background: var(--accent-strong);
+    }
+
+    .meter-key {
+      margin: 18px 0 0;
+      color: var(--subtle);
+      font-size: 0.75rem;
+    }
+
+    .contact-section {
+      padding: 52px 0 76px;
+    }
+
+    .contact-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      padding: clamp(26px, 5vw, 44px);
+      border: 1px solid rgb(195 230 211 / 24%);
+      border-radius: 18px;
+      background: linear-gradient(120deg, rgb(31 56 48 / 78%), rgb(15 23 23 / 82%));
+      box-shadow: 0 24px 70px rgb(0 0 0 / 20%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .contact-inner .eyebrow {
+      margin-bottom: 8px;
+    }
+
+    .contact-inner h2 {
+      margin: 0;
+      font-size: clamp(1.55rem, 3.2vw, 2.45rem);
+      letter-spacing: -0.04em;
+      line-height: 1.15;
+    }
+
+    .contact-inner p:last-child {
+      max-width: 620px;
+      margin: 10px 0 0;
+      color: var(--muted);
+    }
+
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      flex: 0 0 auto;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border: 1px solid var(--accent);
+      border-radius: 8px;
+      background: var(--accent);
+      color: #102019;
+      font-size: 0.88rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 180ms ease, background 180ms ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      background: #d7f0e2;
+    }
+
+    .site-footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 0 30px;
+      border-top: 1px solid var(--line);
+      color: var(--subtle);
+      font-size: 0.78rem;
+    }
+
+    .site-footer p {
+      margin: 0;
+    }
+
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 650ms ease, transform 650ms ease;
+    }
+
+    .js .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .primary-nav a:focus-visible,
+    .menu-toggle:focus-visible,
+    .button:focus-visible,
+    .hero-contact a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr) 190px;
+        gap: 36px;
+      }
+
+      .portrait-wrap {
+        width: 180px;
+      }
+
+      .experience-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .experience-card:last-child {
+        grid-column: 1 / -1;
+        min-height: 270px;
+      }
+
+      .section-heading {
+        grid-template-columns: 120px minmax(0, 1fr);
+        gap: 18px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      :root {
+        --header-height: 66px;
+      }
+
+      .header-inner,
+      .wrap {
+        width: min(var(--page-width), calc(100% - 36px));
+      }
+
+      .brand {
+        font-size: 0.72rem;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .primary-nav {
+        position: fixed;
+        inset: var(--header-height) 0 auto;
+        display: flex;
+        align-items: stretch;
+        flex-direction: column;
+        gap: 0;
+        padding: 8px 18px 18px;
+        border-bottom: 1px solid var(--line);
+        background: rgb(10 15 16 / 96%);
+        backdrop-filter: blur(18px);
+        -webkit-backdrop-filter: blur(18px);
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-8px);
+        transition: opacity 180ms ease, transform 180ms ease;
+      }
+
+      .primary-nav.is-open {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+
+      .primary-nav a {
+        padding: 13px 4px;
+        border-bottom: 1px solid var(--line);
+        font-size: 0.96rem;
+      }
+
+      .primary-nav a:last-child {
+        border-bottom: 0;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: calc(var(--header-height) + 72px) 0 64px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .hero h1 {
+        font-size: clamp(3.3rem, 15vw, 5.2rem);
+      }
+
+      .portrait-wrap {
+        width: min(190px, 55vw);
+        justify-self: start;
+        margin-left: 8px;
+      }
+
+      .portrait-label {
+        right: -34px;
+      }
+
+      .section {
+        padding: 48px 0;
+      }
+
+      .section-heading {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        margin-bottom: 22px;
+      }
+
+      .section-number {
+        padding-top: 0;
+      }
+
+      .about-grid,
+      .skills-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .experience-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .experience-card,
+      .experience-card:last-child {
+        grid-column: auto;
+        min-height: auto;
+      }
+
+      .education-list {
+        padding-inline: 20px;
+      }
+
+      .education-item {
+        grid-template-columns: 1fr auto;
+        gap: 4px 14px;
+      }
+
+      .education-item > div {
+        grid-column: 1;
+      }
+
+      .education-date {
+        grid-column: 1;
+        grid-row: 1;
+      }
+
+      .education-place {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        max-width: 130px;
+      }
+
+      .contact-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .site-footer {
+        flex-direction: column;
+        gap: 6px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+
+      .js .reveal {
+        opacity: 1;
+        transform: none;
+      }
     }
 
     @media print {
-      header, .marquee-bar, .cta-group { display: none; }
-      main { padding: 0; }
-      .hero-grid { margin-bottom: 30px; padding-bottom: 20px; grid-template-columns: 0.6fr 1.4fr; gap: 30px; }
-      .section-block { margin-bottom: 30px; }
-      .catalog-card { min-height: auto; padding: 18px; }
-      .catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    }
+      :root {
+        color-scheme: light;
+      }
 
-    @media (max-width: 900px) {
-      .hero-grid, .catalog-grid { grid-template-columns: 1fr; }
-      header { padding: 16px 20px; }
-      nav { display: none; }
+      body {
+        background: #fff;
+        color: #17211d;
+      }
+
+      .background-video,
+      .background-shade,
+      .site-header,
+      .portrait-label {
+        display: none;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 28px 0;
+      }
+
+      .glass-card,
+      .contact-inner {
+        border-color: #ccd5cf;
+        background: #fff;
+        box-shadow: none;
+        backdrop-filter: none;
+      }
+
+      .hero-lead,
+      .hero-contact,
+      .about-copy p,
+      .experience-card p,
+      .experience-card li,
+      .education-item p,
+      .course-list,
+      .contact-inner p:last-child {
+        color: #35423c;
+      }
+
+      .js .reveal {
+        opacity: 1;
+        transform: none;
+      }
     }
   </style>
 </head>
 <body>
+  <video class="background-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+    <source src="fondo.mp4" type="video/mp4">
+  </video>
+  <div class="background-shade" aria-hidden="true"></div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <div class="brand-name">CHANIA RODRÍGUEZ</div>
-    <nav>
-      <a href="#experiencia"><span>01</span> EXPERIENCIA</a>
-      <a href="#formacion"><span>02</span> FORMACIÓN</a>
-      <a href="#herramientas"><span>03</span> COMPOSICIÓN</a>
-      <a href="#contacto"><span>04</span> CONTACTO</a>
-    </nav>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Chania Rodríguez Zamora, inicio">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>Chania Rodríguez</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#formacion">Educación</a>
+        <a href="#habilidades">Habilidades</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <!-- HERO EDITORIAL -->
-    <section class="hero-grid">
-      <!-- Guarda tu foto de perfil en la misma carpeta como "foto.jpg" -->
-      <img class="hero-photo" src="foto.jpg" alt="Chania Rodríguez">
-      <div class="hero-info">
-        <span class="tag-new">GRADUADA EN TURISMO · 2026</span>
-        <h1 class="hero-title">RECEPCIÓN HOTELERA &amp; GESTIÓN DE CLIENTES</h1>
-        <p class="hero-subtitle">
-          Graduada en Turismo por la Universidad de Cádiz con experiencia práctica en recepción de hoteles de hasta 5 estrellas y gestión integral de huéspedes durante temporada alta.
-        </p>
-        <div class="contact-strip">
-          <span>Jerez de la Frontera, Cádiz</span>
-          <span>·</span>
-          <span>625 93 67 44</span>
-          <span>·</span>
-          <span>chanialezam@gmail.com</span>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Graduada en Turismo · 2026</p>
+          <h1 id="hero-title">Chania <span>Rodríguez</span> Zamora</h1>
+          <p class="hero-role">Recepción hotelera y gestión de clientes</p>
+          <p class="hero-lead">Profesional de recepción hotelera y gestión de clientes, con experiencia en hoteles de hasta 5 estrellas y atención integral a huéspedes durante temporada alta.</p>
+          <div class="hero-contact" aria-label="Datos de contacto">
+            <span>Jerez de la Frontera, Cádiz</span>
+            <a href="tel:+34625936744">625 93 67 44</a>
+            <a href="mailto:chanialezam@gmail.com">chanialezam@gmail.com</a>
+          </div>
         </div>
-        <div class="cta-group">
-          <a href="mailto:chanialezam@gmail.com" class="btn-primary">CONTACTAR</a>
-          <button onclick="window.print()" class="btn-secondary">DESCARGAR PDF</button>
+        <div class="portrait-wrap reveal">
+          <img class="hero-photo" src="foto.jpg" alt="Retrato de Chania Rodríguez Zamora" fetchpriority="high">
+          <span class="portrait-label">Turismo &amp; hospitalidad</span>
         </div>
       </div>
     </section>
 
-    <!-- 01 EXPERIENCIA LABORAL -->
-    <section id="experiencia" class="section-block">
-      <div class="section-header">
-        <h2>01 · EXPERIENCIA LABORAL</h2>
-        <span class="index-num">HOSPITALITY EDIT</span>
+    <section class="section" id="sobre-mi" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="section-number">01 / PERFIL</span>
+          <div>
+            <h2 id="about-title">Sobre mí</h2>
+            <p>Atención cercana, organización y una experiencia cuidada para cada huésped.</p>
+          </div>
+        </div>
+        <div class="about-grid">
+          <article class="glass-card about-copy reveal">
+            <p>Graduada en Turismo por la Universidad de Cádiz, con experiencia práctica en recepción hotelera, gestión de reservas y atención a huéspedes. He trabajado en establecimientos de distintas categorías, incluido un hotel de 5 estrellas, y conozco la dinámica de recepción tanto en prácticas como en temporada alta.</p>
+            <p>Me desenvuelvo en las tareas de check-in y check-out, atención telefónica y presencial, información turística, asignación de habitaciones, facturación y cobros. También cuento con formación en herramientas hoteleras, análisis de datos y creación de contenido.</p>
+          </article>
+          <aside class="glass-card about-aside reveal" aria-label="Resumen profesional">
+            <div class="fact-row"><span>Especialidad</span><strong>Recepción hotelera</strong></div>
+            <div class="fact-row"><span>Formación</span><strong>Grado en Turismo</strong></div>
+            <div class="fact-row"><span>Ubicación</span><strong>Jerez, Cádiz</strong></div>
+            <div class="fact-row"><span>Entorno</span><strong>Hoteles hasta 5 estrellas</strong></div>
+          </aside>
+        </div>
       </div>
-      <div class="catalog-grid">
-        <article class="catalog-card">
-          <div>
-            <div class="card-meta">
-              <span>22-25 JUL. / 15 OCT. 2026</span>
-              <span>EL PUERTO DE SANTA MARÍA</span>
-            </div>
-            <h3 class="card-role">Recepcionista de Hotel (Refuerzo)</h3>
-            <div class="card-company">Hotel Soho Boutique Duques de Medinaceli</div>
-            <div class="card-desc">
-              <p>Cubrición puntual de plantilla por sustitución temporal en establecimiento hotelero de categoría 5 estrellas.</p>
-            </div>
-          </div>
-          <div class="card-meta" style="margin-bottom:0; margin-top:20px;">
-            <span>5 ESTRELLAS</span>
-            <span>REF. 01/26</span>
-          </div>
-        </article>
+    </section>
 
-        <article class="catalog-card">
+    <section class="section" id="experiencia" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="section-number">02 / TRAYECTORIA</span>
           <div>
-            <div class="card-meta">
-              <span>02 MAR. 2026 — 30 JUN. 2026</span>
-              <span>JEREZ DE LA FRONTERA</span>
+            <h2 id="experience-title">Experiencia</h2>
+            <p>Experiencia de recepción y operaciones hoteleras en Cádiz.</p>
+          </div>
+        </div>
+        <div class="experience-grid">
+          <article class="glass-card experience-card reveal">
+            <div>
+              <div class="card-topline">
+                <span>22–25 jul. / 15 oct. 2026</span>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h1m4 0h1m-6 4h1m4 0h1m-5 7v-4h3v4"></path></svg>
+                </span>
+              </div>
+              <h3>Recepcionista de hotel</h3>
+              <div class="company">Hotel Soho Boutique Duques de Medinaceli</div>
+              <p>Cobertura puntual de plantilla por sustitución temporal en un establecimiento hotelero de categoría 5 estrellas.</p>
             </div>
-            <h3 class="card-role">Recepcionista en Prácticas</h3>
-            <div class="card-company">Hotel ITC Jerez</div>
-            <div class="card-desc">
+            <div class="card-foot"><span>El Puerto de Santa María</span><span>5 estrellas</span></div>
+          </article>
+
+          <article class="glass-card experience-card reveal">
+            <div>
+              <div class="card-topline">
+                <span>Mar. – jun. 2026</span>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12M8 20v-6h8v6M8 9h.01M12 9h.01M16 9h.01"></path></svg>
+                </span>
+              </div>
+              <h3>Recepcionista en prácticas</h3>
+              <div class="company">Hotel ITC Jerez</div>
               <ul>
-                <li>Apoyo diario en recepción: check-in y check-out de huéspedes.</li>
-                <li>Atención telefónica y presencial con información turística personalizada.</li>
+                <li>Apoyo diario en recepción: check-in y check-out.</li>
+                <li>Atención telefónica y presencial e información turística personalizada.</li>
                 <li>Gestión de reservas y asignación de habitaciones mediante PMS.</li>
               </ul>
             </div>
-          </div>
-          <div class="card-meta" style="margin-bottom:0; margin-top:20px;">
-            <span>FRONT DESK &amp; PMS</span>
-            <span>REF. 02/26</span>
-          </div>
-        </article>
+            <div class="card-foot"><span>Jerez de la Frontera</span><span>Front desk &amp; PMS</span></div>
+          </article>
 
-        <article class="catalog-card">
-          <div>
-            <div class="card-meta">
-              <span>01 ABR. 2025 — 28 SEPT. 2025</span>
-              <span>CÁDIZ</span>
-            </div>
-            <h3 class="card-role">Recepcionista &amp; Prácticas</h3>
-            <div class="card-company">Hotel Senator Cádiz</div>
-            <div class="card-desc">
+          <article class="glass-card experience-card reveal">
+            <div>
+              <div class="card-topline">
+                <span>Abr. – sept. 2025</span>
+                <span class="card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M4 20V8l8-5 8 5v12M8 20v-6h8v6M8 9h.01M12 9h.01M16 9h.01"></path></svg>
+                </span>
+              </div>
+              <h3>Recepcionista y prácticas</h3>
+              <div class="company">Hotel Senator Cádiz</div>
               <ul>
-                <li>Gestión autónoma del mostrador en temporada alta (jul. — sept. 2025).</li>
-                <li>Facturación, cobros y cuadres de caja diarios.</li>
-                <li>Prácticas curriculares (abr. — jun. 2025): estándares de calidad y operativa de cadena.</li>
+                <li>Gestión autónoma del mostrador en temporada alta (jul. – sept. 2025).</li>
+                <li>Facturación, cobros y cuadres diarios de caja.</li>
+                <li>Prácticas curriculares y aprendizaje de estándares de calidad y operativa de cadena.</li>
               </ul>
             </div>
-          </div>
-          <div class="card-meta" style="margin-bottom:0; margin-top:20px;">
-            <span>TEMPORADA ALTA</span>
-            <span>REF. 03/25</span>
-          </div>
-        </article>
+            <div class="card-foot"><span>Cádiz</span><span>Temporada alta</span></div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- 02 FORMACIÓN Y CURSOS -->
-    <section id="formacion" class="section-block">
-      <div class="section-header">
-        <h2>02 · FORMACIÓN ACADÉMICA &amp; CURSOS</h2>
-        <span class="index-num">ACADEMIC ARCHIVE</span>
+    <section class="section" id="formacion" aria-labelledby="education-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="section-number">03 / APRENDIZAJE</span>
+          <div>
+            <h2 id="education-title">Educación</h2>
+            <p>Formación académica y cursos complementarios.</p>
+          </div>
+        </div>
+        <div class="glass-card education-list reveal">
+          <article class="education-item">
+            <span class="education-date">2022 — 2026</span>
+            <div><h3>Grado en Turismo</h3><p>Formación universitaria</p></div>
+            <span class="education-place">Universidad de Cádiz</span>
+          </article>
+          <article class="education-item">
+            <span class="education-date">2016 — 2019</span>
+            <div><h3>Bachillerato</h3><p>Educación secundaria postobligatoria</p></div>
+            <span class="education-place">Saúl Rubén Delgado Duarte</span>
+          </article>
+          <div class="course-note">
+            <h3>Formación complementaria</h3>
+            <ul class="course-list">
+              <li>Gestión Inteligente de Destinos Turísticos · 2026</li>
+              <li>Influencer Turístico · 2026</li>
+              <li>Ofimática en la Nube: Google Drive · 2022</li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <table class="spec-table">
-        <tr>
-          <td class="spec-label">2022 — 2026</td>
-          <td class="spec-value"><strong>Grado en Turismo</strong> — Universidad de Cádiz</td>
-        </tr>
-        <tr>
-          <td class="spec-label">2016 — 2019</td>
-          <td class="spec-value"><strong>Bachillerato</strong> — Saúl Rubén Delgado Duarte</td>
-        </tr>
-        <tr>
-          <td class="spec-label">FORMACIÓN COMPLEMENTARIA</td>
-          <td class="spec-value">
-            Curso Gestión Inteligente de Destinos Turísticos (2026)<br>
-            Curso Influencer Turístico (2026)<br>
-            Curso Ofimática en la Nube: Google Drive (2022)
-          </td>
-        </tr>
-      </table>
     </section>
 
-    <!-- 03 HERRAMIENTAS E IDIOMAS -->
-    <section id="herramientas" class="section-block">
-      <div class="section-header">
-        <h2>03 · COMPOSICIÓN (HERRAMIENTAS E IDIOMAS)</h2>
-        <span class="index-num">FICHA TÉCNICA</span>
+    <section class="section" id="habilidades" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <span class="section-number">04 / RECURSOS</span>
+          <div>
+            <h2 id="skills-title">Habilidades</h2>
+            <p>Herramientas digitales, sistemas hoteleros e idiomas.</p>
+          </div>
+        </div>
+        <div class="skills-layout">
+          <div class="glass-card skill-groups reveal">
+            <div class="skill-group">
+              <h3>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="1"></rect><path d="M8 22h8m-4-4v4"></path></svg>
+                Software hotelero y datos
+              </h3>
+              <div class="skill-chips">
+                <span class="skill-chip">Winhotel</span><span class="skill-chip">Sihot</span><span class="skill-chip">Power BI</span><span class="skill-chip">Excel</span><span class="skill-chip">Google Drive</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h3>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"></path><path d="m8 15 3-6 2 4 1-2 2 4"></path><circle cx="9" cy="8" r="1"></circle></svg>
+                Contenido y diseño
+              </h3>
+              <div class="skill-chips">
+                <span class="skill-chip">Canva</span><span class="skill-chip">Edición fotográfica</span><span class="skill-chip">Edición de vídeo</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card languages reveal">
+            <h3>Idiomas</h3>
+            <div class="language-row">
+              <div class="language-label"><span>Español</span><span>Nativo</span></div>
+              <div class="language-meter" role="meter" aria-label="Español: nativo" aria-valuemin="0" aria-valuemax="6" aria-valuenow="6">
+                <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span>
+              </div>
+            </div>
+            <div class="language-row">
+              <div class="language-label"><span>Inglés</span><span>B1</span></div>
+              <div class="language-meter" role="meter" aria-label="Inglés: B1" aria-valuemin="0" aria-valuemax="6" aria-valuenow="3">
+                <span class="filled"></span><span class="filled"></span><span class="filled"></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="language-row">
+              <div class="language-label"><span>Alemán</span><span>A2</span></div>
+              <div class="language-meter" role="meter" aria-label="Alemán: A2" aria-valuemin="0" aria-valuemax="6" aria-valuenow="2">
+                <span class="filled"></span><span class="filled"></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <p class="meter-key">Indicador visual basado en la escala de niveles A1–C2.</p>
+          </div>
+        </div>
       </div>
-      <table class="spec-table">
-        <tr>
-          <td class="spec-label">SOFTWARE HOTELERO &amp; DATOS</td>
-          <td class="spec-value">
-            <div class="pill-list">
-              <span class="pill-item">Winhotel</span>
-              <span class="pill-item">Sihot</span>
-              <span class="pill-item">Power BI</span>
-              <span class="pill-item">Excel</span>
-              <span class="pill-item">Google Drive</span>
-            </div>
-          </td>
-        </tr>
-        <tr>
-          <td class="spec-label">CONTENIDO &amp; DISEÑO</td>
-          <td class="spec-value">
-            <div class="pill-list">
-              <span class="pill-item">Canva</span>
-              <span class="pill-item">Edición Fotográfica</span>
-              <span class="pill-item">Edición de Video</span>
-            </div>
-          </td>
-        </tr>
-        <tr>
-          <td class="spec-label">IDIOMAS</td>
-          <td class="spec-value">
-            <div class="pill-list">
-              <span class="pill-item">Español · Nativo</span>
-              <span class="pill-item">Inglés · B1</span>
-              <span class="pill-item">Alemán · A2</span>
-            </div>
-          </td>
-        </tr>
-      </table>
+    </section>
+
+    <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+      <div class="wrap contact-inner reveal">
+        <div>
+          <p class="eyebrow">Hablemos</p>
+          <h2 id="contact-title">¿Buscas a alguien para tu equipo?</h2>
+          <p>Estoy en Jerez de la Frontera y disponible para conversar sobre oportunidades en recepción y atención hotelera.</p>
+        </div>
+        <a class="button" href="mailto:chanialezam@gmail.com">Escribir un correo</a>
+      </div>
     </section>
   </main>
 
-  <!-- CINTA EN MOVIMIENTO -->
-  <div id="contacto" class="marquee-bar">
-    <div class="marquee-content">
-      CHANIA RODRÍGUEZ · GRADUADA EN TURISMO · JEREZ DE LA FRONTERA, CÁDIZ · 625 93 67 44 · CHANIALEZAM@GMAIL.COM · RECEPCIÓN HOTELERA · WINHOTEL &amp; SIHOT · CHANIA RODRÍGUEZ · GRADUADA EN TURISMO · JEREZ DE LA FRONTERA, CÁDIZ · 625 93 67 44 · CHANIALEZAM@GMAIL.COM · RECEPCIÓN HOTELERA · WINHOTEL &amp; SIHOT ·
-    </div>
-  </div>
-
-  <footer>
-    <span>© 2026 CHANIA RODRÍGUEZ — CURRICULUM VITAE</span>
-    <span>JEREZ DE LA FRONTERA · ESPAÑA</span>
+  <footer class="wrap site-footer">
+    <p>© 2026 Chania Rodríguez Zamora · Currículum vitae</p>
+    <p>Jerez de la Frontera · Cádiz, España</p>
   </footer>
 
+  <script>
+    (function () {
+      var menuButton = document.querySelector(".menu-toggle");
+      var navigation = document.querySelector(".primary-nav");
+      var navigationLinks = document.querySelectorAll(".primary-nav a");
+      var revealItems = document.querySelectorAll(".reveal");
+      var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      function closeMenu() {
+        navigation.classList.remove("is-open");
+        document.body.classList.remove("menu-open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Abrir menú");
+      }
+
+      menuButton.addEventListener("click", function () {
+        var isOpen = menuButton.getAttribute("aria-expanded") === "true";
+        if (isOpen) {
+          closeMenu();
+        } else {
+          navigation.classList.add("is-open");
+          document.body.classList.add("menu-open");
+          menuButton.setAttribute("aria-expanded", "true");
+          menuButton.setAttribute("aria-label", "Cerrar menú");
+        }
+      });
+
+      navigationLinks.forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          closeMenu();
+        }
+      });
+
+      if ("IntersectionObserver" in window && !reducedMotion) {
+        var revealObserver = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealItems.forEach(function (item) {
+          revealObserver.observe(item);
+        });
+      } else {
+        revealItems.forEach(function (item) {
+          item.classList.add("is-visible");
+        });
+      }
+
+    }());
+  </script>
 </body>
 </html>
